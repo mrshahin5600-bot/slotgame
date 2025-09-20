@@ -1,0 +1,2 @@
+# slotgame
+Win real money 
